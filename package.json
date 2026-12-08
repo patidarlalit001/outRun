@@ -1,0 +1,23 @@
+{
+  "name": "outrun",
+  "version": "1.0.0",
+  "description": "we are building a website to maintain our RUN CLUB ",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patidarlalit001/outRun.git"
+  },
+  "author": "Ashish Bhardwaj & Lalit Patidar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/patidarlalit001/outRun/issues"
+  },
+  "homepage": "https://github.com/patidarlalit001/outRun#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
