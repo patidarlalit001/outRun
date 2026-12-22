@@ -1,9 +1,23 @@
-const express = require('express');
-const app = express();
+const mongoose = require('mongoose');
+const dotenv = require('dotenc');
+dotenv.config({ path: './config.env' });
+
+const app = require('./app');
+
+const db = process.env.DATABASE.replace('<PASSWORD>',
+    process.env.DATABASE_PASSWORD
+);
+
+mongoose.connect(db, {
+    useNewUrlParser: true,
+    useCreateIndex: true,
+    useFindAndModify: false,
+    useUnifiedTopology: true
+}).then(() => console.log('DB connection  established successfully'));
 
 
+const port = process.env.PORT || 8000;
 
-const PORT = process.env.PORT || 3000;
-app.listen(PORT , () => {
-    console.log("server is listening on port 3000");
+app.listen(port , () => {
+    console.log(`App is running on port ${port}`);
 });
